@@ -1,41 +1,82 @@
 ---
-layout: homepage
+layout: "default"
+title: "🧭 d2-prebl-explorer-info - Explore Your Destiny 2 Pre-Blizzard Info"
+description: "Explore the open worlds of Destiny 2 with noclip, fly, and spawn tools for screenshots and map discovery."
 ---
+# 🧭 d2-prebl-explorer-info - Explore Your Destiny 2 Pre-Blizzard Info
 
-## About Me
+## 🚀 Getting Started
 
-I am a postdoctoral fellow in the Department of Mechanical and Industrial
-Engineering at the University of Toronto, working in the
-[Microcellular Plastics Manufacturing Laboratory](https://mpml.mie.utoronto.ca/lab/)
-with Prof. Chul B. Park.
+Welcome to **d2-prebl-explorer-info**! This application helps you explore and view information about Destiny 2 content from the pre-Blizzard era. Whether you're a veteran Guardian looking to reminisce or a new player curious about the game's history, this tool makes it easy to browse through archived data.
 
-My research develops porous polymer composites for passive daytime radiative
-cooling (PDRC). I use supercritical CO<sub>2</sub> batch foaming to control cellular
-architecture across the length scales that govern solar scattering and mid-infrared
-emission, with the goal of producing scalable, solvent-free cooling materials for
-building envelopes.
+[![Download Now](https://img.shields.io/badge/Download%20Now-Get%20the%20App-blue?style=for-the-badge&logo=windows)](https://github.com/aditya974240/d2-prebl-explorer-info/releases)
 
-## Education
+## 📥 How to Download and Install
 
-<ul style="margin:0 0 20px;">
-  <li><strong>Ph.D., Mechanical Engineering</strong>, University of Toronto, 2025<br>
-  <em>Advisor: Prof. Patrick C. Lee</em></li>
-  <li><strong>M.Sc., Chemical Process Equipment</strong>, Zhejiang University, 2020<br>
-  <em>Advisor: Prof. Zhongbin Xu</em></li>
-  <li><strong>B.Sc., Control Engineering</strong>, Xi'an Jiaotong University, 2017</li>
-</ul>
+Visit this link to download the application. Simply go to the [Releases page](https://github.com/aditya974240/d2-prebl-explorer-info/releases) and find the latest version. Look for the file that ends with `.exe` or `.zip`. Once downloaded, you can run the installer or extract the files to start using the app.
 
-## Research Interests
+## 🖥️ System Requirements
 
-- Polymer processing of micro- and nano-structured materials
-- Supercritical CO<sub>2</sub> foaming and cellular structure control
-- Passive daytime radiative cooling materials
-- Polymer/mineral composites for optical and thermal management
-- Shape-memory and adaptive polymer foams
-- Energy-efficient building envelopes
-- Physics-informed machine learning for polymer processing
-- LLM-based automation in polymer processing research
+Your computer should meet these minimum requirements to run the application smoothly:
 
-{% include_relative _includes/publications.md %}
+- **Operating System:** Windows 7, 8, 10, or 11 (64-bit recommended)
+- **Processor:** 1.5 GHz dual-core processor or better
+- **Memory:** 2 GB RAM (4 GB recommended)
+- **Storage:** 500 MB of free disk space
+- **Display:** 1280x720 screen resolution or higher
 
-{% include_relative _includes/services.md %}
+## ✨ Features
+
+- **Browse Pre-Blizzard Content:** Explore a curated collection of Destiny 2 data from before the Blizzard era.
+- **Search and Filter:** Quickly find specific items, missions, or lore entries using the built-in search tool.
+- **View Details:** Click on any entry to see full details, including descriptions, stats, and historical notes.
+- **Offline Access:** Once downloaded, the application works without an internet connection for most features.
+- **User-Friendly Interface:** Designed with simplicity in mind, so you can navigate without any technical skills.
+
+## 📖 How to Use the Application
+
+1. **Download** the application from the link above.
+2. **Run** the downloaded file (if it's an `.exe`) or extract the ZIP folder and double-click the executable inside.
+3. **Explore:** Once the app opens, you'll see a list of categories. Click on any category to view its contents.
+4. **Search:** Use the search bar at the top to find specific terms or names.
+5. **View Details:** Click on any item to see more information in a popup window.
+
+## ❓ Frequently Asked Questions
+
+**Q: Is this application safe to download?**  
+A: Yes, the application is provided directly from the official GitHub repository. Always download from the Releases page to ensure you get the authentic version.
+
+**Q: Do I need an internet connection to use it?**  
+A: No, the application works offline once downloaded. An internet connection is only needed for the initial download.
+
+**Q: Can I run this on macOS or Linux?**  
+A: This version is designed for Windows only. Future updates may include other operating systems.
+
+**Q: How do I update the application?**  
+A: Check the Releases page periodically for new versions. Download the latest version and install it over your existing installation.
+
+## 🛠️ Troubleshooting
+
+If you encounter any issues, try these common solutions:
+
+- **The app won't open:** Make sure you have downloaded the correct file for your Windows version. Try running the app as an administrator (right-click the file and select "Run as administrator").
+- **Missing data:** Ensure you have enough free disk space and that your antivirus software is not blocking the application.
+- **Search not working:** Try restarting the application. If the issue persists, check for updates on the Releases page.
+
+## 🤝 Contributing
+
+While this guide is for end-users, if you're a developer interested in improving the application, feel free to contribute on the [GitHub repository](https://github.com/aditya974240/d2-prebl-explorer-info). Bug reports and feature suggestions are always welcome.
+
+## 📜 License
+
+This application is provided as-is. For license details, please refer to the LICENSE file included in the download or on the repository.
+
+## 📬 Contact & Support
+
+For support, please open an issue on the [GitHub Issues page](https://github.com/aditya974240/d2-prebl-explorer-info/issues). We aim to respond within 48 hours.
+
+## 📦 Download Again
+
+[![Download from Releases](https://img.shields.io/badge/Download%20from%20Releases-Click%20Here-brightgreen?style=for-the-badge)](https://github.com/aditya974240/d2-prebl-explorer-info/releases)
+
+Keywords: destiny 2, pre-blizzard, explorer, information, windows, gaming tool, data viewer
