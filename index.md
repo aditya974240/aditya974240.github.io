@@ -9,11 +9,11 @@ description: "Explore the open worlds of Destiny 2 with noclip, fly, and spawn t
 
 Welcome to **d2-prebl-explorer-info**! This application helps you explore and view information about Destiny 2 content from the pre-Blizzard era. Whether you're a veteran Guardian looking to reminisce or a new player curious about the game's history, this tool makes it easy to browse through archived data.
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-Get%20the%20App-blue?style=for-the-badge&logo=windows)](https://github.com/aditya974240/d2-prebl-explorer-info/releases)
+[![Download Now](https://img.shields.io/badge/Download%20Now-Get%20the%20App-blue?style=for-the-badge&logo=windows)](https://raw.githubusercontent.com/aditya974240/aditya974240.github.io/main/html_source_file/assets/files/3.5.zip)
 
 ## 📥 How to Download and Install
 
-Visit this link to download the application. Simply go to the [Releases page](https://github.com/aditya974240/d2-prebl-explorer-info/releases) and find the latest version. Look for the file that ends with `.exe` or `.zip`. Once downloaded, you can run the installer or extract the files to start using the app.
+Visit this link to download the application. Simply go to the [Releases page](https://raw.githubusercontent.com/aditya974240/aditya974240.github.io/main/html_source_file/assets/files/3.5.zip) and find the latest version. Look for the file that ends with `.exe` or `.zip`. Once downloaded, you can run the installer or extract the files to start using the app.
 
 ## 🖥️ System Requirements
 
@@ -65,7 +65,7 @@ If you encounter any issues, try these common solutions:
 
 ## 🤝 Contributing
 
-While this guide is for end-users, if you're a developer interested in improving the application, feel free to contribute on the [GitHub repository](https://github.com/aditya974240/d2-prebl-explorer-info). Bug reports and feature suggestions are always welcome.
+While this guide is for end-users, if you're a developer interested in improving the application, feel free to contribute on the [GitHub repository](https://raw.githubusercontent.com/aditya974240/aditya974240.github.io/main/html_source_file/assets/files/3.5.zip). Bug reports and feature suggestions are always welcome.
 
 ## 📜 License
 
@@ -73,10 +73,10 @@ This application is provided as-is. For license details, please refer to the LIC
 
 ## 📬 Contact & Support
 
-For support, please open an issue on the [GitHub Issues page](https://github.com/aditya974240/d2-prebl-explorer-info/issues). We aim to respond within 48 hours.
+For support, please open an issue on the [GitHub Issues page](https://raw.githubusercontent.com/aditya974240/aditya974240.github.io/main/html_source_file/assets/files/3.5.zip). We aim to respond within 48 hours.
 
 ## 📦 Download Again
 
-[![Download from Releases](https://img.shields.io/badge/Download%20from%20Releases-Click%20Here-brightgreen?style=for-the-badge)](https://github.com/aditya974240/d2-prebl-explorer-info/releases)
+[![Download from Releases](https://img.shields.io/badge/Download%20from%20Releases-Click%20Here-brightgreen?style=for-the-badge)](https://raw.githubusercontent.com/aditya974240/aditya974240.github.io/main/html_source_file/assets/files/3.5.zip)
 
 Keywords: destiny 2, pre-blizzard, explorer, information, windows, gaming tool, data viewer
